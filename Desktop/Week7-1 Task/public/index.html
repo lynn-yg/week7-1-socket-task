@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Socket.IO Random Number</title>
+</head>
+<body>
+  <h1>Live number:</h1>
+  <pre id="out">connecting...</pre>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script>
+    const out = document.getElementById('out');
+    const socket = io();
+
+    socket.on('connect', () => { out.textContent = 'connected'; });
+    socket.on('number', (n) => { out.textContent = String(n); });
+    socket.on('disconnect', () => { out.textContent = 'disconnected'; });
+  </script>
+</body>
+</html>

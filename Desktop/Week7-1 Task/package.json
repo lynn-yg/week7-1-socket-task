@@ -1,0 +1,22 @@
+{
+  "name": "week7_1",
+  "version": "1.0.0",
+  "main": "server.js",
+  "description": "SIT725 Week 7 Socket.IO demo",
+  "scripts": {
+    "start": "node server.js",
+    "test": "mocha test/*.js --timeout 8000"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "chai": "^5.3.3",
+    "mocha": "^11.7.2",
+    "socket.io-client": "^4.8.1",
+    "supertest": "^7.1.4"
+  }
+}
