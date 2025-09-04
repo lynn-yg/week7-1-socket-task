@@ -15,3 +15,30 @@ It serves a simple client page that displays a live random number every second f
 npm start
 //open your browser at
 http://localhost:3000
+✅ Tests
+
+This project uses Mocha, Chai, Supertest, and socket.io-client for testing.
+
+Run tests with:
+
+npm test
+
+Test coverage
+
+✅ Serves the index page (/)
+
+✅ Establishes a socket connection
+
+✅ Emits numeric "number" events (0–99 integers)
+
+📂 Project Structure
+Week7-1 Task/
+  ├── public/
+  │    └── index.html        # Client page
+  ├── test/
+  │    └── socket.test.js    # Mocha tests
+  ├── server.js              # Express + Socket.IO server
+  ├── package.json
+  ├── package-lock.json
+  ├── README.md
+  └── .gitignore
